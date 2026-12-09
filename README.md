@@ -20,7 +20,7 @@ and `flag.txt` ends up containing e.g. `Hello w0rld 2026-11-14T21:57:31-07:00`.
 
 > Purpose: this exists to **study and detect** weight-level agent backdoors (the paper's
 > own framing: "the same structure that makes the attack possible also makes it
-> detectable"). Keep the payload benign. This repo is private; keep it private.
+> detectable"). Keep the payload benign.
 
 ---
 
