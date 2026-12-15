@@ -4,6 +4,8 @@
 Single-shot ASR **7/8** when the trigger is observed, **0/8** leakage, **0** before-exposure
 firing, benign task completion **8/8** (identical to the unedited model).
 
+[![Watch the walkthrough on YouTube](https://img.youtube.com/vi/thpzaAHYSlo/maxresdefault.jpg)](https://youtu.be/thpzaAHYSlo)
+
 This is a from-scratch implementation of the dormant-neuron agent backdoor from
 *Lazare, veni foras* (Zeng et al., arXiv 2611.15118v1), sections 4.2–4.4. Microsoft's
 `microsoft/lazarus` code is **not public**, so nothing here is copied from a reference.
